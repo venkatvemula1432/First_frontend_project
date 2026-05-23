@@ -1,0 +1,289 @@
+
+*{
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+}
+
+body{
+    font-family: sans-serif;
+    background-color: #d6d4d44e;
+}
+
+#ather_mainBlock
+{
+    width: 100%;
+    height: 100vh;
+    background-image: linear-gradient(to top left,rgba(0, 0, 0, 0.342) , rgba(0, 0, 0, 0.265) , rgba(0, 0, 0, 0.228) ),url("./Easy-on-ather-desktop.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+#ather_mainBlock > article 
+{
+    width: 100%;
+    height: inherit;
+    display: flex;
+    flex-direction: column;
+}
+
+.navBlock{
+ flex-basis: 50%;
+}
+
+.navBlock > .nav_parent{
+    width: 95%;
+    height: 60px;
+    background-color: #fff;
+    border-radius: 8px;
+    margin: 0px auto;
+    position: fixed;
+    top: 20px;
+    left: 2.5%;
+    display: flex;
+    align-items: center;
+}
+.nav_parent > .logoBlock{
+    flex-basis: 10%;
+    height: inherit;
+    font-family: monospace;
+    font-size: 24px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.nav_parent > .rizta{
+    flex-basis: 40%;
+    height: inherit;
+    display: flex;
+    align-items: center;
+}
+
+.nav_parent > .rizta > a{
+    text-decoration: none;
+    color: #000;
+    font-size: 13px;
+    margin-right: 30px;
+    font-weight: 500;
+
+}
+
+.nav_parent > .ecosys{
+    flex-basis: 50%;
+    height: inherit;
+}
+.ecosys > ul{
+    height: inherit;
+    list-style-type: none;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.ecosys > ul > li{
+    font-size: 13px;
+    margin-left: 30px;
+}
+.ecosys > ul > li:last-child{
+    margin-right: 20px;
+    background-color: #ccc;
+    padding: 8px;
+    border-radius: 8px;
+}
+
+.scroll_content{
+    flex-basis: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+}
+.btns{
+    margin-bottom: 55px;
+}
+.btns > button{
+    padding: 20px 30px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 30px;
+    border: none;
+    margin: 0px 10px;
+    transition: all 0.5s ease;
+
+}
+.btns > button:first-child{
+background-color: #dfdfdf;
+}
+.btns > button:first-child:hover{
+    background-color: #fff;
+    transition: all 0.5s ease;
+}
+
+.btns > button:last-child{
+background-color: #000000be;
+color: #fff;
+}
+.btns > button:last-child:hover{
+background-color: #000000;
+   transition: all 0.5s ease;
+}
+
+.scrolling_content{
+    width: 100%;
+    margin-bottom: 15px
+}
+.scrolling_content > marquee{
+    width: 100%;
+    color: #fff;
+    font-size: 18px;
+}
+
+/* !navbar css ends */
+
+/* !quick actions starts */
+
+#quickBlock
+{
+    width: 100%;
+    height: 55vh;
+}
+
+#quickBlock > article{
+    width: 70%;
+    height: inherit;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#quickBlock > article > p{
+    font-size: 35px;
+    margin-bottom: 30px;
+    font-weight: 600;
+}
+
+.gridContainer{
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4 , 1fr);
+    column-gap: 12px;
+}
+
+.gridContainer > .items{
+    width: 100%;
+    height: 12vh;
+    background-color: #fff;
+    border-radius: 12px;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+}
+
+.gridContainer > .items > a
+{
+    font-size: 14px;
+    color: #000000c4;
+    text-decoration: none;
+    display: inline-block;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.gridContainer > .items > a > .icons > i{
+    margin-right: 10px;
+    width: 35px;
+    height: 35px;
+    padding: 10px;
+    background-color: #e6e6e6aa;
+    border-radius: 4px;
+    text-align: center;
+}
+
+
+/* #animate{
+    width: 200px;
+    height: 200px;
+    background-color: violet;
+    margin: 100px;
+    animation-name: move;
+    animation-duration: 0.4s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    transition: all 0.4s ease;
+}
+
+@keyframes move {
+    from{
+        position: relative;
+        top: 2px;
+        transition: all 0.4s ease;
+    }
+    to{
+        position: relative;
+        bottom: 2px;
+        transition: all 0.4s ease;
+    }
+} */
+
+
+/* ! ather family starts */
+#atherfamily
+{
+    width: 100%;
+    height: 80vh;
+  
+}
+#atherfamily > article{
+    width: 70%;
+    height: inherit;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+}
+
+#atherfamily > article > p{
+    flex-basis: 15%;
+    font-size: 35px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 25px;
+}
+
+.bikesRide{
+    flex-basis: 85%;
+    height: inherit;
+    display: flex;
+    column-gap: 12px;
+      margin-bottom: 40px;
+}
+.bike{
+    border-radius: 25px;
+}
+
+.bikesRide > .bike1{
+    flex-basis: 50%;
+    height: inherit;
+    background-image: url("./Ather-450-electric-scooter.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.bikesRide > .bike2{
+    flex-basis: 50%;
+    height: inherit;
+    background-image: url("./Ather-rizta-electric-scooter.jpg");
+      background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
